@@ -1,0 +1,59 @@
+@font-face {
+    font-family: "unbounded";
+    src: url("../Fontes/Unbounded-Bold.ttf")
+    format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "poppins";
+    src: url("../")
+    format ("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+  background-color: #000;
+  color: #e9d5ff;
+  font-family: "Poppins", sans-serif;
+}
+
+
+header h1 {
+  font-size: 75px;
+  color: #9333ea;
+    text-align: center;
+    font-family: "Unbounded";
+}
+
+
+.contato {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+
+.contato p {
+    color: #9333ea;
+  font-size: 2rem;
+  font-family: "poppins";
+  line-height: 1.8;
+  margin-bottom: 24px;
+  
+}
+
+
+.contato a {
+  color: #a855f7;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.contato a:hover {
+  text-decoration: underline;
+}
